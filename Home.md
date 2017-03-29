@@ -1,1 +1,2 @@
-Welcome to the CO_Prometheus.Stratis wiki!
+## CO Prometheus
+Eine Zeus-Missions Vorlage.
