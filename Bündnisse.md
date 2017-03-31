@@ -1,3 +1,5 @@
+MODUL IST UNZUVERLÄSSIG UND AB VERSION 0.5.1 DEAKTIVIERT
+
 ## Benutzung
 Modul auf irgendeiner Position absetzen. Wenn Modul auf einer Einheit abgesetzt wird, wird die Seite der gewählten Einheit im folgenden Dialog vorselektiert.
 

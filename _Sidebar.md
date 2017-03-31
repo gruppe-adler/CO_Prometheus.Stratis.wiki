@@ -11,4 +11,3 @@ CO Prometheus
 * [[Client-FPS]]
 * [[Loadouts]]
 * [[Startposition]]
-* [[Bündnisse]]
